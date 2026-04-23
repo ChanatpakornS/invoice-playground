@@ -1,6 +1,6 @@
 module github.com/ChanatpakornS/inventory-demo/REST
 
-go 1.25.0
+go 1.26.2
 
 require (
 	github.com/gofiber/fiber/v3 v3.0.0-rc.2
